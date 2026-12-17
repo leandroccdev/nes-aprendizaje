@@ -1,3 +1,5 @@
+; Dibuja colores aleatorios en una pasada
+
 ; Random byte provisto por el emulador
 define SYS_RANDOM $fe
 
